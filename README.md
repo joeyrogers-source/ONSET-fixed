@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>ONSET-fixes</h1>
+  <h1>ONSET-fixed</h1>
   <p><b>ONSET, minus the annoying shit.</b></p>
 </div>
 
